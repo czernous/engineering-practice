@@ -47,3 +47,7 @@ New specialist standards require evidence and a demonstrated need, with no specu
 - Keep Markdown as the canonical source; generate other formats when needed.
 
 See [the changelog](CHANGELOG.md) for document revisions.
+
+## Licence
+
+The original documentation in this repository is licensed under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](LICENSE). Attribute Anton Chernous and link to the relevant source revision when reusing or adapting it. The licence applies only to material for which the licensor has the necessary rights; it does not relicense third-party material or referenced repositories. Any future software or source code will need an explicitly identified software licence.
